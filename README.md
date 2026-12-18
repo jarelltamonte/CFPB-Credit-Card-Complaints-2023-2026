@@ -1,6 +1,6 @@
 # CFPB Credit Card Complaints, 2023-2026
 
-An exploratory analysis of consumer credit card complaints from the U.S. Consumer Financial Protection Bureau (CFPB). The project looks at what people complain about, which companies get the most complaints, how often a complaint ends in relief, and how results differ by issue, channel and consumer group.
+An exploratory analysis of consumer credit card complaints from the U.S. Consumer Financial Protection Bureau (CFPB). The project looks at what people complain about, which companies get the most complaints, how often a complaint ends in relief, and how results differ by issue, channel, and consumer group.
 
 **Tools:** Python 3.12, pandas, matplotlib, seaborn
 
@@ -81,6 +81,24 @@ Combining the three tags, 41,944 complaints (18.2%) are tagged. Their relief rat
 The gap is not just a result of the different issue mix. Within the top eight issues, tagged complaints have a higher relief rate in five of them, by 2.6 to 5.1 points (purchase problems, fees or interest, closing an account, payment problems and incorrect report information), and are within one point of everyone else in the other three. The overall gap comes from older Americans: servicemember complaints end in relief about as often as untagged ones.
 
 The gap is small, so it should be read as a modest difference in outcomes and not as evidence of how either group is treated. The data shows what happened, not why, and the interval treats complaints as independent, which they are not quite, so it is a rough guide.
+
+## Recommendations
+
+These are suggested actions based on the patterns above. The data shows outcomes, not causes, so each one is a starting point to investigate and not a proven fix.
+
+1. **Make billing disputes the first priority.** Problems with a purchase on the statement are about 30% of card-issuer complaints and reached 35.7% in 2026, and only about a third of them end in relief. Issuers and regulators should look first at how disputes are investigated and how clearly their status is communicated.
+2. **Treat fees and interest complaints as a prevention opportunity.** They have the highest relief rate (37%), mostly monetary, which suggests many are settled by reversing a charge. Clearer fee disclosure and proactive refunds for common errors could stop these complaints before they are filed. Complaints from older Americans and servicemembers are more often about fees or interest (14.6% vs 10.4%), so notices to those customers deserve extra attention.
+3. **Explain more up front where complaints end with an explanation only.** For trouble using your card, struggling to pay your bill and closing an account, 80-84% of complaints end with no relief. Clearer in-app guidance, hardship options and account-closing information could resolve these before they become complaints.
+4. **Benchmark the companies at both ends of the relief range.** Bread Financial (52%), Citi (49%) and Bank of America (42%) resolve far more complaints with relief than Barclays (9%) or the 22-24% group of Capital One, Synchrony, Chase and American Express. Companies at the low end should check whether the gap comes from how they handle complaints or from the kind of complaints they receive, which this analysis cannot separate.
+5. **Consumers can pick any channel.** Relief rates are 27-29% whether a complaint comes in through the web, a referral or the phone, so the most convenient channel is fine. Complaints about fees, interest and purchases are the most likely to end in relief, so include the specific charge and date.
+6. **Check how complaints are classified.** About 53,000 complaints (18.8%) against credit bureaus are filed under credit cards but concern credit reports, and their share fell from 29.0% in 2024 to 5.3% in 2026. Analysts should separate them, and the 2026 change should be checked (a real decline or a change in how complaints are recorded) before reading trends.
+
+### Next steps for the analysis
+
+- Adjust company complaint volume for size, using customer counts or card balances.
+- Check whether the gaps between companies hold within each issue.
+- Break the 2026 rise in purchase problems down by sub-issue and company.
+- Add complaint narratives, if available, for text analysis.
 
 ## Limitations
 
