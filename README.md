@@ -1,9 +1,5 @@
 # CFPB Credit Card Complaints, 2023-2026
 
-![Top 10 card issuers: complaints by outcome](figures/q2_company_outcomes_stacked.png)
-
-## Overview
-
 An exploratory analysis of consumer credit card complaints from the U.S. Consumer Financial Protection Bureau (CFPB). The project looks at what people complain about, which companies get the most complaints, how often a complaint ends in relief, and how results differ by issue, channel and consumer group.
 
 **Tools:** Python 3.12, pandas, matplotlib, seaborn
